@@ -25,8 +25,9 @@ What is intentionally ignored:
 1. Clone this repo into `/Users/yourname/.openclaw/workspace`.
 2. Copy the example files from `examples/` into the parent OpenClaw directory and fill in local values.
 3. Run `./bin/install_root_wrappers.sh` to recreate the compatibility scripts in `/Users/yourname/.openclaw/`.
-4. Put your Telegram bot token in `/Users/yourname/.openclaw/secrets/telegram.bot.token`.
-5. If needed, update absolute paths inside workflow scripts.
+4. Run `./bin/install_timeout_alert_poll_launchagent.sh` to install the timeout alert poller directly from `workspace`.
+5. Put your Telegram bot token in `/Users/yourname/.openclaw/secrets/telegram.bot.token`.
+6. If needed, update absolute paths inside workflow scripts.
 
 ## Git workflow
 
