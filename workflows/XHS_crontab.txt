@@ -1,0 +1,11 @@
+# 小红书每日运营 - 每天早上 9:00 自动发布 5 篇笔记
+# 工作流：XHS_daily_publish.sh
+
+# 每天早上 9:00 执行
+0 9 * * * /bin/bash /Users/suojianbin/.openclaw/workspace/workflows/XHS_daily_publish.sh 2>&1 | tee -a /Users/suojianbin/XHS_cron.log
+
+# 每小时检查服务状态
+0 * * * * /Users/suojianbin/.openclaw/workspace/tools/xiaohongshu/status_xhs_mcp.sh
+
+# 每 12 小时检查登录状态
+0 0,12 * * * python3 /Users/suojianbin/.openclaw/workspace/tools/xiaohongshu/xhs_api_client.py check-login 2>&1 | tee -a /Users/suojianbin/XHS_login.log

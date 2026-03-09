@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "name": "xhs_publish_daily",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "bash /Users/yourname/.openclaw/workspace/workflows/XHS_daojing_daily.sh"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "telegram",
+        "to": "<telegram-user-id>"
+      }
+    },
+    {
+      "name": "ai_news_daily",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "bash /Users/yourname/.openclaw/workspace/AI_collect.sh"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "telegram",
+        "to": "<telegram-user-id>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "xiaohongshu-tool",
+  "name": "Xiaohongshu Tool",
+  "description": "Expose local xiaohongshu MCP/API actions as an OpenClaw agent tool.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

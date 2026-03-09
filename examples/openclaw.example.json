@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.2",
+    "lastTouchedAt": "2026-03-09T04:13:04.546Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-05T10:54:56.942Z",
+    "lastRunVersion": "2026.3.1-beta.1",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "update": {
+    "channel": "beta"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "custom-127-0-0-1-11434": {
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "apiKey": "local-ollama",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3.5:9b",
+            "name": "qwen3.5:9b",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          },
+          {
+            "id": "glm-4.7-flash:q8_0",
+            "name": "glm-4.7-flash:q8_0",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          },
+          {
+            "id": "qwen2.5:14b",
+            "name": "qwen2.5:14b",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          },
+          {
+            "id": "qwen3.5:27b",
+            "name": "qwen3.5:27b",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          },
+          {
+            "id": "deepseek-coder:33b",
+            "name": "deepseek-coder:33b",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          },
+          {
+            "id": "qwen3.5:35b-a3b-q4_K_M",
+            "name": "qwen3.5:35b-a3b-q4_K_M",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "custom-127-0-0-1-11434/qwen3.5:9b"
+      },
+      "models": {
+        "custom-127-0-0-1-11434/qwen3.5:9b": {},
+        "custom-127-0-0-1-11434/qwen3.5:27b": {},
+        "custom-127-0-0-1-11434/glm-4.7-flash:q8_0": {},
+        "custom-127-0-0-1-11434/qwen2.5:14b": {},
+        "custom-127-0-0-1-11434/deepseek-coder:33b": {},
+        "custom-127-0-0-1-11434/qwen3.5:35b-a3b-q4_K_M": {}
+      },
+      "workspace": "/Users/yourname/.openclaw/workspace",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "timeoutSeconds": 1800
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "allowlist",
+      "tokenFile": "/Users/yourname/.openclaw/secrets/telegram.bot.token",
+      "allowFrom": [
+        "<telegram-user-id>"
+      ],
+      "groupPolicy": "open",
+      "streaming": "off",
+      "network": {
+        "autoSelectFamily": false,
+        "dnsResultOrder": "ipv4first"
+      }
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "REPLACE_WITH_YOUR_GATEWAY_TOKEN"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "load": {}
+  },
+  "plugins": {
+    "allow": [
+      "xiaohongshu-tool",
+      "telegram"
+    ],
+    "entries": {
+      "telegram": {
+        "enabled": true
+      },
+      "xiaohongshu-tool": {
+        "enabled": true
+      }
+    }
+  }
+}

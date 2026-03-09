@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Tavily search wrapper
+
+if [ -z "$TAVILY_API_KEY" ]; then
+  echo "Error: TAVILY_API_KEY environment variable is not set." >&2
+  exit 1
+fi
+
+# Join all arguments as query
+QUERY=$(printf '%s ' "$@")
+# Trim trailing space
+QUERY=$(echo "$QUERY" | sed 's/ *$//')
+
+RESPONSE=$(curl -s -X POST https://api.tavily.com/search \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -H "Authorization: Bearer $TAVILY_API_KEY" \
+  -d '{"query":"'"$QUERY"'"}')
+
+echo "$RESPONSE"

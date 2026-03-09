@@ -1,0 +1,5 @@
+0 9 * * * /bin/bash /Users/suojianbin/.openclaw/workspace/workflows/XHS_daily_publish.sh 2>&1 | tee -a /Users/suojianbin/.openclaw/workspace/logs/XHS_publish.log
+10 * * * * /bin/bash /Users/suojianbin/.openclaw/workspace/AI_push.sh 2>&1 | tee -a /Users/suojianbin/.openclaw/workspace/logs/AI_news.log
+0 */2 * * * /bin/bash /Users/suojianbin/.openclaw/workspace/workflows/check_heartbeat.sh 2>&1 | tee -a /Users/suojianbin/.openclaw/workspace/logs/heartbeat.log
+* * * * * /usr/bin/python3 /Users/suojianbin/.openclaw/timeout_alert_poll.py >/dev/null 2>&1
+*/2 * * * * cd /Users/suojianbin/.openclaw && python3 workflows/XHS_daojing_daily.py --test >> /Users/suojianbin/.openclaw/logs/XHS_daojing_daily.cron.log 2>&1

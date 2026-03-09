@@ -1,0 +1,51 @@
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# Python / Node caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+node_modules/
+
+# Local runtime state
+.clawhub/
+.openclaw/workspace-state.json
+.pi/
+.quarantine/
+logs/
+memory/
+posts.json
+
+# Local profile / memory
+USER.md
+MEMORY.md
+
+# Debug output
+*.log
+*.out
+*.err
+*.pid
+*.jsonl
+*.jsonl.*
+*.tmp
+
+# Skill manager metadata
+skills/*/.clawhub/
+
+# Xiaohongshu local auth / binaries / traces
+tools/xiaohongshu/data/
+tools/xiaohongshu/.mcp_alert_port_conflict
+tools/xiaohongshu/devtools_traces/
+tools/xiaohongshu/cookies.json
+tools/xiaohongshu/xiaohongshu-mcp-darwin-arm64
+tools/xiaohongshu/xiaohongshu-login-darwin-arm64
+tools/xiaohongshu/*.tar.gz
+
+# Project secrets / progress
+projects/帛书道德经/token.text
+projects/帛书道德经/.last_chunk
+projects/帛书道德经/.pending_chapters
+projects/帛书道德经/.last_chunk.bak*
