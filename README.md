@@ -9,6 +9,7 @@ Why this repo lives in `workspace`:
 
 What is versioned:
 - custom workflows and scripts
+- daemon code under `daemons/`
 - project content under `projects/`
 - custom skills, prompts, and tool glue code
 - media and examples needed by your workflows
@@ -23,8 +24,9 @@ What is intentionally ignored:
 
 1. Clone this repo into `/Users/yourname/.openclaw/workspace`.
 2. Copy the example files from `examples/` into the parent OpenClaw directory and fill in local values.
-3. Put your Telegram bot token in `/Users/yourname/.openclaw/secrets/telegram.bot.token`.
-4. If needed, update absolute paths inside workflow scripts.
+3. Run `./bin/install_root_wrappers.sh` to recreate the compatibility scripts in `/Users/yourname/.openclaw/`.
+4. Put your Telegram bot token in `/Users/yourname/.openclaw/secrets/telegram.bot.token`.
+5. If needed, update absolute paths inside workflow scripts.
 
 ## Git workflow
 
@@ -33,4 +35,10 @@ cd /Users/suojianbin/.openclaw/workspace
 git add -A
 git commit -m "Describe the change"
 git push origin main
+```
+
+Or use the helper:
+
+```bash
+/Users/suojianbin/.openclaw/workspace/bin/git_push_workspace.sh "Describe the change"
 ```
